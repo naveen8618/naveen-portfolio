@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080812" />
+    <meta name="color-scheme" content="dark" />
+
+    <title>Naveen M | Python Full Stack Developer &amp; Generative AI Enthusiast</title>
+    <meta
+      name="description"
+      content="Naveen M is a Python Full Stack Developer and Generative AI enthusiast based in Bengaluru, India. B.Tech CS (AIML) graduate building Django web applications and exploring LLMs, RAG and AI agents."
+    />
+    <meta name="author" content="Naveen M" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Naveen M | Python Full Stack Developer &amp; Generative AI Enthusiast"
+    />
+    <meta
+      property="og:description"
+      content="Python Full Stack Developer and Generative AI enthusiast based in Bengaluru, India. Explore projects, skills, certificates and resumes."
+    />
+    <meta property="og:image" content="assets/images/og-image.jpg" />
+    <meta
+      property="og:image:alt"
+      content="Naveen M — Python Full Stack Developer and Generative AI Enthusiast"
+    />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:site_name" content="Naveen M — Portfolio" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Naveen M | Python Full Stack Developer &amp; Generative AI Enthusiast"
+    />
+    <meta
+      name="twitter:description"
+      content="Python Full Stack Developer and Generative AI enthusiast based in Bengaluru, India. Explore projects, skills, certificates and resumes."
+    />
+    <meta name="twitter:image" content="assets/images/og-image.jpg" />
+
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="assets/images/profile.jpg" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="site-bg" aria-hidden="true">
+      <span class="site-bg__grid"></span>
+      <span class="site-bg__orb site-bg__orb--purple"></span>
+      <span class="site-bg__orb site-bg__orb--blue"></span>
+    </div>
+
+    <header class="site-header" id="site-header">
+      <div class="container header__inner">
+        <a class="brand" href="#home">
+          <span class="brand__mark" id="brand-mark" aria-hidden="true">NM</span>
+          <span class="brand__text">
+            <span class="brand__name" id="brand-name">Naveen M</span>
+            <span class="brand__meta" aria-hidden="true">Python · Gen AI</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <ul class="site-nav__list" id="nav-links"></ul>
+        </nav>
+
+        <div class="header__actions">
+          <a class="btn btn--primary btn--small header__cta" href="#contact">
+            Let's talk
+            <span class="btn__icon" data-icon="arrowUpRight" aria-hidden="true"></span>
+          </a>
+          <button
+            class="nav-toggle"
+            id="nav-toggle"
+            type="button"
+            aria-controls="site-nav"
+            aria-expanded="false"
+            aria-label="Open navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+      <span class="scroll-progress" id="scroll-progress" aria-hidden="true"></span>
+    </header>
+
+    <main id="main-content">
+      <!-- HOME / HERO -->
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="container hero__grid">
+          <div class="hero__content" id="hero-content">
+            <p class="eyebrow"><span class="eyebrow__dot"></span> Portfolio</p>
+            <h1 class="hero__name" id="hero-title">Naveen M</h1>
+            <p class="hero__role">Python Full Stack Developer</p>
+            <p class="hero__intro">
+              Computer Science and Technology (AIML) graduate interested in Python
+              Full Stack Development and Generative AI.
+            </p>
+          </div>
+          <div class="hero__visual" id="hero-visual"></div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section section--about" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow"><span>01</span> About me</p>
+            <div class="section-header__row">
+              <h2 class="section-title" id="about-title">
+                Curious by nature,
+                <span class="text-gradient">focused on building.</span>
+              </h2>
+              <p class="section-lead">
+                A computer science graduate turning what I learn into practical,
+                well-structured web experiences.
+              </p>
+            </div>
+          </header>
+
+          <div class="about__grid">
+            <div class="about__copy reveal" id="about-copy"></div>
+            <div class="journey reveal" id="journey-timeline"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section section--skills" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow"><span>02</span> Skills</p>
+            <div class="section-header__row">
+              <h2 class="section-title" id="skills-title">
+                A toolkit built for
+                <span class="text-gradient">full stack — and what's next.</span>
+              </h2>
+              <p class="section-lead">
+                The technologies I work with day to day, and the areas I'm actively learning.
+              </p>
+            </div>
+          </header>
+
+          <div class="skills-grid" id="skills-grid"></div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section section--projects" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow"><span>03</span> Projects</p>
+            <div class="section-header__row">
+              <h2 class="section-title" id="projects-title">
+                Selected work,
+                <span class="text-gradient">live and on GitHub.</span>
+              </h2>
+              <p class="section-lead">
+                Live client websites and hands-on development projects, each with a link to the live site or the source code.
+              </p>
+            </div>
+          </header>
+
+          <div class="projects-grid" id="projects-grid"></div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATES -->
+      <section
+        class="section section--certificates"
+        id="certificates"
+        aria-labelledby="certificates-title"
+      >
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow"><span>04</span> Certificates</p>
+            <div class="section-header__row">
+              <h2 class="section-title" id="certificates-title">
+                Verified skills,
+                <span class="text-gradient">on record.</span>
+              </h2>
+              <p class="section-lead">
+                Four HackerRank skill certificates, each linked to its individual
+                verification page.
+              </p>
+            </div>
+          </header>
+
+          <div class="certificates-grid" id="certificates-grid"></div>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS -->
+      <section
+        class="section section--achievements"
+        id="achievements"
+        aria-labelledby="achievements-title"
+      >
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow"><span>05</span> Achievements</p>
+            <div class="section-header__row">
+              <h2 class="section-title" id="achievements-title">
+                Consistency,
+                <span class="text-gradient">measured.</span>
+              </h2>
+              <p class="section-lead">
+                A few milestones from solving problems and showing up consistently.
+              </p>
+            </div>
+          </header>
+
+          <div class="achievements-grid" id="achievements-grid"></div>
+        </div>
+      </section>
+
+      <!-- RESUMES -->
+      <section class="section section--resume" id="resume" aria-labelledby="resume-title">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow"><span>06</span> Resume</p>
+            <div class="section-header__row">
+              <h2 class="section-title" id="resume-title">
+                Two resumes.
+                <span class="text-gradient">One clear next step.</span>
+              </h2>
+              <p class="section-lead" id="resume-description">
+                Choose the version that best matches the role you're hiring for.
+              </p>
+            </div>
+          </header>
+
+          <div class="resumes-grid" id="resume-grid"></div>
+          <div class="empty-state" id="resume-empty" hidden>
+            <p>Resume files are being updated. Please check back shortly.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="contact-shell reveal" id="contact-shell">
+            <div class="contact-shell__glow" aria-hidden="true"></div>
+            <p class="eyebrow"><span>07</span> Contact</p>
+            <h2 class="section-title" id="contact-title">
+              Let's build something
+              <span class="text-gradient">worth using.</span>
+            </h2>
+            <p class="contact-shell__copy">
+              I'm open to entry-level Python full stack and Generative AI opportunities.
+            </p>
+            <a class="btn btn--primary" href="mailto:naveennaveen83946@gmail.com">
+              Email me
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="site-footer">
+      <div class="container">
+        <div class="footer__top" id="footer-top">
+          <div class="footer__brand">
+            <span class="brand__mark">NM</span>
+            <p>Naveen M</p>
+          </div>
+          <nav class="footer__nav" id="footer-nav" aria-label="Footer navigation"></nav>
+          <div class="footer__socials" id="footer-socials"></div>
+        </div>
+        <div class="footer__bottom">
+          <p>
+            © <span id="copyright-year">2026</span> Naveen M. All rights reserved.
+          </p>
+          <p>Designed &amp; built with care.</p>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      class="back-to-top"
+      id="back-to-top"
+      type="button"
+      aria-label="Back to top"
+      title="Back to top"
+    >
+      <span data-icon="arrowUp" aria-hidden="true"></span>
+    </button>
+
+    <!-- Resume picker -->
+    <dialog class="resume-dialog" id="resume-dialog" aria-labelledby="resume-dialog-title">
+      <button
+        class="resume-dialog__close"
+        type="button"
+        data-dialog-close
+        aria-label="Close resume picker"
+      >
+        <span data-icon="close" aria-hidden="true"></span>
+      </button>
+      <p class="eyebrow"><span class="eyebrow__dot"></span> Resume downloads</p>
+      <h2 id="resume-dialog-title">Choose a resume</h2>
+      <p class="resume-dialog__copy">
+        Pick the version that fits the role. Each file downloads directly.
+      </p>
+      <div class="resume-dialog__options" id="resume-options"></div>
+    </dialog>
+
+    <noscript>
+      <div class="noscript">
+        <p>
+          This portfolio uses JavaScript to render its content. You can still reach
+          Naveen at
+          <a href="mailto:naveennaveen83946@gmail.com">naveennaveen83946@gmail.com</a>
+          or
+          <a href="tel:+918618769966">+91 8618769966</a>.
+        </p>
+      </div>
+    </noscript>
+
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
