@@ -78,15 +78,10 @@ window.PORTFOLIO_DATA = {
     ],
     floatingCards: [
       {
-        icon: "graduation",
-        label: "Education",
-        value: "B.Tech CS (AIML)",
-        position: "top",
-      },
-      {
         icon: "code",
         label: "Core stack",
         value: "Python · Django",
+        extra: "Generative AI",
         position: "bottom",
       },
     ],

@@ -288,4 +288,7 @@ Personal portfolio content and images belong to Naveen M. The site code may be r
 
 ---
 
+## Before you go live
 
+1. Replace `assets/resume/Naveen_Generative_AI_Resume.pdf` with the real Generative AI resume (it is currently identical to the Full Stack one).
+2. After Cloudflare gives you your URL, make `og:image` / `twitter:image` in `index.html` absolute (e.g. `https://your-site.pages.dev/assets/images/og-image.jpg`) and add `<link rel="canonical">` and `og:url`.

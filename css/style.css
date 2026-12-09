@@ -3444,10 +3444,6 @@ a.contact-row:hover .contact-row__arrow {
     grid-column: auto;
   }
 
-  .floating-card--bottom {
-    display: none;
-  }
-
   .project-features ul {
     grid-template-columns: 1fr;
   }
@@ -3583,6 +3579,18 @@ p {
 
   .hero__highlight strong {
     font-size: 1.3rem;
+  }
+}
+
+.floating-card__text .floating-card__extra {
+  margin-top: 2px;
+  color: #9bdcf9;
+}
+
+@media (max-width: 900px) {
+  /* keep the menu button on the right edge of the header */
+  .header__actions {
+    margin-left: auto;
   }
 }
 

@@ -347,6 +347,7 @@
               <span class="floating-card__text">
                 <span>${escapeHTML(card.label)}</span>
                 <strong>${escapeHTML(card.value)}</strong>
+                ${card.extra ? `<strong class="floating-card__extra">${escapeHTML(card.extra)}</strong>` : ""}
               </span>
             </div>`;
         })
